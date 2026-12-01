@@ -1,102 +1,102 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Кофейня Le&Di — Петербург</title>
-<style>
-  :root {
-    --coffee-dark: #3b2a1a;
-    --coffee: #6f4e37;
-    --coffee-light: #b07d4f;
-    --cream: #f7f1e8;
-    --accent: #c98f4e;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { font-family: "Segoe UI", Arial, sans-serif; color: var(--coffee-dark); background: var(--cream); line-height: 1.65; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кофейня Le&Di — Петербург</title>
+  <style>
+    :root {
+      --coffee-dark: #3b2a1a;
+      --coffee: #6f4e37;
+      --coffee-light: #b07d4f;
+      --cream: #f7f1e8;
+      --accent: #c98f4e;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Segoe UI", Arial, sans-serif; color: var(--coffee-dark); background: var(--cream); line-height: 1.65; }
 
-  /* ---------- Шапка ---------- */
-  header { background: var(--coffee-dark); color: #fff; position: sticky; top: 0; z-index: 10; }
-  .nav-wrap { max-width: 1100px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; }
-  .logo { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; font-weight: bold; letter-spacing: 1px; }
-  .burger { display: none; background: none; border: none; color: #fff; font-size: 1.6rem; cursor: pointer; }
-  nav ul { list-style: none; display: flex; gap: 26px; }
-  nav a { color: #fff; text-decoration: none; padding: 6px 2px; border-bottom: 2px solid transparent; transition: border-color .3s; }
-  nav a:hover { border-bottom-color: var(--accent); }
+    /* ---------- Шапка ---------- */
+    header { background: var(--coffee-dark); color: #fff; position: sticky; top: 0; z-index: 10; }
+    .nav-wrap { max-width: 1100px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; font-weight: bold; letter-spacing: 1px; }
+    .burger { display: none; background: none; border: none; color: #fff; font-size: 1.6rem; cursor: pointer; }
+    nav ul { list-style: none; display: flex; gap: 26px; }
+    nav a { color: #fff; text-decoration: none; padding: 6px 2px; border-bottom: 2px solid transparent; transition: border-color .3s; }
+    nav a:hover { border-bottom-color: var(--accent); }
 
-  /* ---------- Главный блок ---------- */
-  .hero {
-    text-align: center; padding: 130px 20px 110px; color: #fff;
-    background: linear-gradient(rgba(59,42,26,.72), rgba(59,42,26,.72)),
-                url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1600&q=80") center/cover no-repeat;
-  }
-  .hero h1 { font-size: 2.6rem; margin-bottom: 14px; }
-  .hero p { max-width: 560px; margin: 0 auto 30px; font-size: 1.1rem; }
-  .btn { display: inline-block; background: var(--accent); color: var(--coffee-dark); padding: 12px 34px; border-radius: 30px; text-decoration: none; font-weight: bold; transition: transform .2s; }
-  .btn:hover { transform: translateY(-2px); }
+    /* ---------- Главный блок ---------- */
+    .hero {
+      text-align: center; padding: 130px 20px 110px; color: #fff;
+      background: linear-gradient(rgba(59,42,26,.72), rgba(59,42,26,.72)),
+                  url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1600&q=80") center/cover no-repeat;
+    }
+    .hero h1 { font-size: 2.6rem; margin-bottom: 14px; }
+    .hero p { max-width: 560px; margin: 0 auto 30px; font-size: 1.1rem; }
+    .btn { display: inline-block; background: var(--accent); color: var(--coffee-dark); padding: 12px 34px; border-radius: 30px; text-decoration: none; font-weight: bold; transition: transform .2s; }
+    .btn:hover { transform: translateY(-2px); }
 
-  /* ---------- Разделы ---------- */
-  section { max-width: 1100px; margin: 0 auto; padding: 64px 20px; }
-  section h2 { font-size: 1.9rem; margin-bottom: 22px; color: var(--coffee); }
-  section h2::after { content: ""; display: block; width: 60px; height: 3px; background: var(--accent); margin-top: 8px; border-radius: 2px; }
+    /* ---------- Разделы ---------- */
+    section { max-width: 1100px; margin: 0 auto; padding: 64px 20px; }
+    section h2 { font-size: 1.9rem; margin-bottom: 22px; color: var(--coffee); }
+    section h2::after { content: ""; display: block; width: 60px; height: 3px; background: var(--accent); margin-top: 8px; border-radius: 2px; }
 
-  .about-flex { display: flex; gap: 36px; align-items: flex-start; flex-wrap: wrap; }
-  .about-flex img { max-width: 420px; width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(59,42,26,.18); }
-  .about-text { flex: 1 1 320px; }
-  .about-text p + p { margin-top: 14px; }
+    .about-flex { display: flex; gap: 36px; align-items: flex-start; flex-wrap: wrap; }
+    .about-flex img { max-width: 420px; width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(59,42,26,.18); }
+    .about-text { flex: 1 1 320px; }
+    .about-text p + p { margin-top: 14px; }
 
-  /* ---------- Меню: карточки с фото ---------- */
-  .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px; }
-  .menu-card {
-    background: #fff; border-radius: 14px; overflow: hidden;
-    box-shadow: 0 4px 14px rgba(59,42,26,.1);
-    transition: transform .25s, box-shadow .25s;
-  }
-  .menu-card:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(59,42,26,.18); }
-  .menu-card img { width: 100%; height: 180px; object-fit: cover; display: block; }
-  .menu-body { padding: 16px 18px 20px; }
-  .menu-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-  .menu-top h3 { font-size: 1.05rem; }
-  .price { font-weight: bold; color: var(--coffee); white-space: nowrap; }
-  .menu-body p { font-size: .9rem; color: #7a6a58; margin-top: 6px; }
+    /* ---------- Меню: карточки с фото ---------- */
+    .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px; }
+    .menu-card {
+      background: #fff; border-radius: 14px; overflow: hidden;
+      box-shadow: 0 4px 14px rgba(59,42,26,.1);
+      transition: transform .25s, box-shadow .25s;
+    }
+    .menu-card:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(59,42,26,.18); }
+    .menu-card img { width: 100%; height: 180px; object-fit: cover; display: block; }
+    .menu-body { padding: 16px 18px 20px; }
+    .menu-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .menu-top h3 { font-size: 1.05rem; }
+    .price { font-weight: bold; color: var(--coffee); white-space: nowrap; }
+    .menu-body p { font-size: .9rem; color: #7a6a58; margin-top: 6px; }
 
-  /* ---------- Галерея ---------- */
-  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .gallery img { width: 100%; height: 240px; object-fit: cover; border-radius: 10px; box-shadow: 0 5px 16px rgba(59,42,26,.15); }
+    /* ---------- Галерея ---------- */
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .gallery img { width: 100%; height: 240px; object-fit: cover; border-radius: 10px; box-shadow: 0 5px 16px rgba(59,42,26,.15); }
 
-  /* ---------- Форма ---------- */
-  form { background: #fff; border-radius: 12px; padding: 28px; max-width: 520px; box-shadow: 0 5px 18px rgba(59,42,26,.1); }
-  label { display: block; margin: 14px 0 6px; font-weight: bold; font-size: .95rem; }
-  input, textarea { width: 100%; padding: 11px 14px; border: 1px solid #d8cabb; border-radius: 8px; font: inherit; background: #fdfaf6; }
-  input:focus, textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
-  .error { color: #c0392b; font-size: .88rem; min-height: 20px; margin-top: 4px; }
-  form button { margin-top: 18px; border: none; cursor: pointer; font: inherit; }
-  .success { color: #2e7d32; font-weight: bold; margin-top: 10px; }
+    /* ---------- Форма ---------- */
+    form { background: #fff; border-radius: 12px; padding: 28px; max-width: 520px; box-shadow: 0 5px 18px rgba(59,42,26,.1); }
+    label { display: block; margin: 14px 0 6px; font-weight: bold; font-size: .95rem; }
+    input, textarea { width: 100%; padding: 11px 14px; border: 1px solid #d8cabb; border-radius: 8px; font: inherit; background: #fdfaf6; }
+    input:focus, textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .error { color: #c0392b; font-size: .88rem; min-height: 20px; margin-top: 4px; }
+    form button { margin-top: 18px; border: none; cursor: pointer; font: inherit; }
+    .success { color: #2e7d32; font-weight: bold; margin-top: 10px; }
 
-  /* ---------- Футер ---------- */
-  footer { background: var(--coffee-dark); color: #e9ddcf; padding: 34px 20px; text-align: center; margin-top: 40px; }
-  footer a { color: var(--accent); text-decoration: none; }
-  footer a:hover { text-decoration: underline; }
-  .socials { margin: 16px 0; display: flex; justify-content: center; gap: 22px; }
-  .socials a svg { width: 34px; height: 34px; fill: #e9ddcf; transition: fill .3s; }
-  .socials a:hover svg { fill: var(--accent); }
-  .copy { font-size: .9rem; opacity: .8; }
+    /* ---------- Футер ---------- */
+    footer { background: var(--coffee-dark); color: #e9ddcf; padding: 34px 20px; text-align: center; margin-top: 40px; }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .socials { margin: 16px 0; display: flex; justify-content: center; gap: 22px; }
+    .socials a svg { width: 34px; height: 34px; fill: #e9ddcf; transition: fill .3s; }
+    .socials a:hover svg { fill: var(--accent); }
+    .copy { font-size: .9rem; opacity: .8; }
 
-  /* ---------- Адаптивность ---------- */
-  @media (max-width: 720px) {
-    .gallery { grid-template-columns: repeat(2, 1fr); }
-    .hero h1 { font-size: 2rem; }
-    .burger { display: block; }
-    nav { display: none; width: 100%; }
-    nav.open { display: block; }
-    nav ul { flex-direction: column; gap: 8px; padding: 12px 20px 20px; }
-  }
-  @media (max-width: 420px) {
-    .gallery { grid-template-columns: 1fr; }
-    .hero { padding: 90px 16px 70px; }
-  }
-</style>
+    /* ---------- Адаптивность ---------- */
+    @media (max-width: 720px) {
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+      .hero h1 { font-size: 2rem; }
+      .burger { display: block; }
+      nav { display: none; width: 100%; }
+      nav.open { display: block; }
+      nav ul { flex-direction: column; gap: 8px; padding: 12px 20px 20px; }
+    }
+    @media (max-width: 420px) {
+      .gallery { grid-template-columns: 1fr; }
+      .hero { padding: 90px 16px 70px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -138,12 +138,12 @@
            alt="Интерьер кофейни Le&Di">
       <div class="about-text">
         <p>Мы открылись в 2026 году и поначалу боялись, что будем «ещё одной точкой
-        с кофе на карте». Не вышло: гости возвращаются, а бариста уже знают,
-        кто пьёт как капучино, а кто — без сахара, и молоко не предлагать.</p>
+        с кофе на карте». Не вышло: гости возвращаются, а бариста уже знают, кто пьёт капучино,
+        а кто — без сахара, и кому молоко не предлагать.</p>
         <p>Название собралось само: Le — от слова «лёгкость», Di — от «диалог».
         Лёгкий кофе и разговоры за столиком — вот и вся философия.</p>
-        <p>Круассаны печём по утрам, к десяти их обычно уже разбирают.
-        Так что если хотите тёплый — приходите к открытию, в восемь.</p>
+        <p>Круассаны печём по утрам, их обычно разбирают быстро.
+        Так что если хотите тёплый — приходите к обеду или утром.</p>
         <p>Работаем каждый день с 8:00 до 22:00. Санкт-Петербург.</p>
       </div>
     </div>
@@ -167,7 +167,8 @@
         </div>
       </div>
       <div class="menu-card">
-        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab77m?w=600&q=80" alt="Латте на овсяном молоке">
+        <!-- Новое фото для латте на овсяном -->
+        <img src="https://images.unsplash.com/photo-1579959454383-4739c1927d23?w=600&q=80" alt="Латте на овсяном молоке">
         <div class="menu-body">
           <div class="menu-top"><h3>Латте на овсяном</h3><span class="price">270 ₽</span></div>
           <p>Овсяное молоко шведского бренда — мягче обычного и без привкуса «из коробки».</p>
@@ -184,14 +185,16 @@
         <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" alt="Круассан классический">
         <div class="menu-body">
           <div class="menu-top"><h3>Круассан</h3><span class="price">180 ₽</span></div>
-          <p>Хрустит так, что соседи по столику оглядываются. К утру обычно кончается.</p>
+          <!-- Исправленный текст про круассан -->
+          <p>Хрустит так, что соседи по столику оглядываются. К обеду обычно разбирают.</p>
         </div>
       </div>
       <div class="menu-card">
         <img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=600&q=80" alt="Чизкейк домашний">
         <div class="menu-body">
           <div class="menu-top"><h3>Чизкейк</h3><span class="price">320 ₽</span></div>
-          <p>Готовим по рецепту повара Дианы — она и дала вторую букву нашему названию.</p>
+          <!-- Исправленный текст про чизкейк -->
+          <p>Готовим по уникальному рецепту. Попробуйте и не пожалеете.</p>
         </div>
       </div>
     </div>
@@ -272,3 +275,4 @@
 </script>
 </body>
 </html>
+
